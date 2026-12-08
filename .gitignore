@@ -1,0 +1,25 @@
+# Unreal Engine generated files
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+
+# Plugin generated files
+/Plugins/*/Intermediate/
+
+# IDE files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+
+# Packaged builds
+/Packaged/
+/Windows/
+/WindowsNoEditor/
+
+# Temporary files
+*.log
+Thumbs.db
