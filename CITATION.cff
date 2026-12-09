@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following information."
+license: MIT
+
+title: "PDSAN - Perception-Driven Spatial Audio Navigation"
+
+authors:
+  - family-names: "Patel"
+    given-names: "Jay Sanjaybhai"
+    affiliation: "Nirma University"
+
+type: software
+
+repository-code: "https://github.com/jaybhaiji876/PDSAN-Unreal-Engine"
+
+abstract: "An academic research prototype developed using Unreal Engine 5.7 to investigate perception-driven spatial audio navigation in dynamic 3D environments for visually impaired users."
+
+keywords:
+  - Human-Computer Interaction
+  - Accessibility
+  - Spatial Audio
+  - Assistive Technology
+  - Unreal Engine
+  - MetaSounds
+  - Audio Navigation
+  - Sonification
